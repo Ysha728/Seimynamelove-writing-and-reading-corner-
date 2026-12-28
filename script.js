@@ -1,6 +1,6 @@
 // Add your own stories here. Everyone who visits will see them.
 const STORIES = [
-  {title:"Your first one-shot", type:"One-shot", mood:"Kilig", body:"Replace this with your story."},
+  {"title":" Behind the closed door","type":"Poem","mood":"Soft","body":"I close the door and slam it hard,\nWith shaking hands, I fall apart.\nWith every sob and every tear,\nI wish the world would disappear.\n\nThey ask me if I'm doing fine;\nI nod and laugh, and hide the line.\nBut inside here, I cannot breathe,\nMy heart forgets its steady beat.\n\nI am the flower, soft and bright,\nThat brings the weary souls some light.\nBut tell me why-when I'm alone-\nI cannot seem to bloom my own?\n\n🪻- seimynamelove"},
   {title:"Chapter 1", type:"Novel", mood:"Hopeful", body:"Replace this with your first chapter."},
   {title:"A little poem", type:"Poem", mood:"Soft", body:"Replace this with your poem.\nNew lines stay as you type them."},
 ];
