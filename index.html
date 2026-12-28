@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stories by Trisha Mae</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Literata:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="bar"></div>
+<div id="petals" aria-hidden="true"></div>
+<header>
+  <h1>Trisha Mae’s Lavender Library 🪻</h1>
+  <p>One-shots, a novel, and poems. Pick a mood and stay a while.</p>
+  <div class="row">
+    <button id="surprise">🎁 Surprise me</button>
+    <button id="night">🌙 Night mode</button>
+    <button id="write">✍️ Writing corner</button>
+  </div>
+</header>
+<main>
+  <div class="row" id="types"></div>
+  <div class="row" id="moods"></div>
+  <section id="list"></section>
+</main>
+
+<dialog id="reader">
+  <div class="row">
+    <button id="close">Close</button>
+    <button id="smaller">A−</button>
+    <button id="bigger">A+</button>
+    <button id="love">🤍 Love it</button>
+  </div>
+  <h2 id="rTitle"></h2>
+  <div id="rBody"></div>
+</dialog>
+
+<dialog id="studio">
+  <h2>Writing corner</h2>
+  <p>Your draft stays on this device. To publish, copy the code and paste it into script.js.</p>
+  <input id="sTitle" placeholder="Title" aria-label="Title">
+  <select id="sType" aria-label="Type"><option>One-shot</option><option>Novel</option><option>Poem</option></select>
+  <select id="sMood" aria-label="Mood"><option>Soft</option><option>Kilig</option><option>Sad</option><option>Hopeful</option></select>
+  <textarea id="sBody" rows="10" placeholder="Once upon a lavender evening…" aria-label="Your writing"></textarea>
+  <p id="count">0 words</p>
+  <div class="row"><button id="copy">Copy publish code</button><button id="done">Close</button></div>
+  <textarea id="out" rows="4" aria-label="Publish code" hidden readonly></textarea>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>
+
