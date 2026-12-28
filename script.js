@@ -33,7 +33,10 @@ function render() {
     const name = document.createElement("b");
     name.textContent = s.title;
     const minutes = Math.max(1, Math.ceil(s.body.split(/\s+/).length / 200));
-    card.append(name, `${s.type} · ${s.mood} · ${minutes} min ${loved.includes(s.title) ? "💜" : ""}`);
+    const cover = document.createElement("span");
+    cover.className = "cover " + s.type;
+    cover.textContent = {Soft:"☁️", Kilig:"💌", Sad:"🌧️", Hopeful:"🌷"}[s.mood] || "🪻";
+    card.append(cover, name, `${s.type} · ${s.mood} · ${minutes} min ${loved.includes(s.title) ? "💜" : ""}`);
     card.onclick = () => open(s);
     return card;
   }));
@@ -110,4 +113,3 @@ $("copy").onclick = async () => {
 
 render();
 burst("🪻", 14);
-
